@@ -1,0 +1,16 @@
+{
+  "name": "Dagens Fras — Swedish Phrase of the Day",
+  "short_name": "Dagens Fras",
+  "description": "A new Swedish phrase every day with English translation and pronunciation audio.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#224466",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
