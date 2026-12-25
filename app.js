@@ -570,7 +570,7 @@
       el.filterTabs.hidden = true;
     } else {
       el.drawerTitle.textContent = "Sentence Archive";
-      el.drawerSubtitle.textContent = `${PHRASES.length} semi-advanced Swedish sentences`;
+      el.drawerSubtitle.textContent = `${PHRASES.length} casual day-to-day Swedish sentences`;
       el.filterTabs.hidden = false;
       renderFilterTabs();
     }
