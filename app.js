@@ -1,12 +1,12 @@
 (() => {
   const PHRASES = Array.isArray(window.SWEDISH_PHRASES) ? window.SWEDISH_PHRASES : [];
   const STORAGE_KEYS = {
-    favorites: "dagensfras.favorites.v1",
+    favorites: "dagensmening.favorites.v1",
     theme: "dagensfras.theme.v1",
     streak: "dagensfras.streak.v1"
   };
 
-  // Fixed anchor date so phrase rotation stays predictable and consistent worldwide
+  // Fixed anchor date so sentence rotation stays predictable and consistent worldwide
   const EPOCH_YEAR = 2026;
   const EPOCH_MONTH = 0; // January
   const EPOCH_DAY = 1;
@@ -95,7 +95,7 @@
     }
   }
 
-  // Date & Deterministic Daily Phrase Rotation
+  // Date & Deterministic Daily Sentence Rotation
   function getLocalDateWithOffset(offsetDays = 0) {
     const now = new Date();
     return new Date(now.getFullYear(), now.getMonth(), now.getDate() + offsetDays);
@@ -293,7 +293,7 @@
 
     el.favoriteBtn.classList.toggle("is-active", isFav);
     el.favoriteBtn.setAttribute("aria-pressed", String(isFav));
-    el.favoriteBtn.setAttribute("title", isFav ? "Remove from saved phrases" : "Save phrase");
+    el.favoriteBtn.setAttribute("title", isFav ? "Remove from saved sentences" : "Save sentence");
 
     const count = state.favorites.length;
     el.favCountBadge.textContent = String(count);
@@ -326,7 +326,12 @@
       el.phraseIndex.textContent = `No. ${String(state.activePhraseIndex + 1).padStart(2, "0")}`;
 
       el.swedishPhrase.textContent = phrase.swedish;
-      el.phoneticGuide.textContent = phrase.phonetic ? `/${phrase.phonetic}/` : "";
+      if (phrase.phonetic) {
+        el.phoneticGuide.textContent = phrase.phonetic;
+        el.phoneticGuide.hidden = false;
+      } else {
+        el.phoneticGuide.hidden = true;
+      }
       el.englishTranslation.textContent = phrase.english;
 
       el.exampleSv.textContent = phrase.exampleSv || "";
@@ -345,7 +350,7 @@
       el.nextDayBtn.disabled = !state.isRandomView && state.dayOffset >= 0;
       el.todayBtn.hidden = !state.isRandomView && state.dayOffset === 0;
 
-      // Update speech notice visibility on phrase switch
+      // Update speech notice visibility on sentence switch
       el.speechNotice.hidden = true;
       if ("speechSynthesis" in window) {
         window.speechSynthesis.cancel();
@@ -391,10 +396,10 @@
     const idx = state.favorites.indexOf(phrase.swedish);
     if (idx === -1) {
       state.favorites.push(phrase.swedish);
-      showToast("Saved to your phrases");
+      showToast("Saved to your sentences");
     } else {
       state.favorites.splice(idx, 1);
-      showToast("Removed from saved phrases");
+      showToast("Removed from saved sentences");
     }
 
     saveJson(STORAGE_KEYS.favorites, state.favorites);
@@ -409,10 +414,10 @@
     const phrase = PHRASES[state.activePhraseIndex];
     if (!phrase) return;
 
-    const text = `${phrase.swedish} — ${phrase.english}`;
+    const text = `${phrase.swedish}\n${phrase.english}`;
     try {
       await navigator.clipboard.writeText(text);
-      showToast("Copied phrase");
+      showToast("Copied sentence");
     } catch {
       const textarea = document.createElement("textarea");
       textarea.value = text;
@@ -422,9 +427,9 @@
       textarea.select();
       try {
         document.execCommand("copy");
-        showToast("Copied phrase");
+        showToast("Copied sentence");
       } catch {
-        showToast("Could not copy phrase");
+        showToast("Could not copy sentence");
       }
       document.body.removeChild(textarea);
     }
@@ -497,8 +502,8 @@
       const empty = document.createElement("li");
       empty.className = "drawer-empty";
       empty.textContent = isFavMode
-        ? "No saved phrases yet. Tap the heart on any phrase you love!"
-        : "No phrases match your search.";
+        ? "No saved sentences yet. Tap the heart on any sentence you want to keep!"
+        : "No sentences match your search.";
       el.drawerList.appendChild(empty);
       return;
     }
@@ -557,15 +562,15 @@
     el.drawerSearchInput.value = "";
 
     if (mode === "favorites") {
-      el.drawerTitle.textContent = "Saved Phrases";
+      el.drawerTitle.textContent = "Saved Sentences";
       el.drawerSubtitle.textContent =
         state.favorites.length === 1
-          ? "1 phrase saved on this device"
-          : `${state.favorites.length} phrases saved on this device`;
+          ? "1 sentence saved on this device"
+          : `${state.favorites.length} sentences saved on this device`;
       el.filterTabs.hidden = true;
     } else {
-      el.drawerTitle.textContent = "Phrase Archive";
-      el.drawerSubtitle.textContent = `${PHRASES.length} everyday Swedish phrases`;
+      el.drawerTitle.textContent = "Sentence Archive";
+      el.drawerSubtitle.textContent = `${PHRASES.length} semi-advanced Swedish sentences`;
       el.filterTabs.hidden = false;
       renderFilterTabs();
     }
@@ -612,7 +617,7 @@
 
     el.listenExampleBtn.addEventListener("click", () => {
       const phrase = PHRASES[state.activePhraseIndex];
-      speakSwedish(phrase.exampleSv, 0.92, el.listenExampleBtn);
+      speakSwedish(phrase.exampleSv, 0.94, el.listenExampleBtn);
     });
 
     el.favoriteBtn.addEventListener("click", toggleFavorite);

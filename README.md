@@ -1,12 +1,12 @@
-# Dagens Fras — Swedish Phrase of the Day
+# Dagens Mening — Swedish Sentence of the Day
 
-A minimal, mobile-friendly web app that presents a new Swedish phrase every day with:
+A minimal, mobile-friendly web app that presents a meaningful, semi-advanced (B1–B2) Swedish sentence every day:
 
-- **Swedish phrase** + **phonetic pronunciation guide**
-- **English translation** and occasional literal meaning
+- **Full, real-world Swedish sentences** (no beginner filler) with **spoken pronunciation tips**
+- **Natural English translation** and structural/literal sense where helpful
 - **Pronunciation audio** (`Listen` and `Slow 0.68×`) using the browser's Swedish speech synthesis (`sv-SE`)
-- **Example sentence** (with its own play button) and cultural note
-- **Favorites**, **daily streak**, **Yesterday / Random** navigation, and a searchable **Archive** of 60 everyday Swedish phrases
+- **Natural conversational reply** (with its own play button) and **nuance & grammar notes**
+- **Favorites**, **daily streak**, **Yesterday / Random** navigation, and a searchable **Archive** of 60 everyday adult Swedish sentences
 - **Light & Candlelight Dark Mode** plus `Add to Home Screen` PWA manifest
 
 ## Live Site

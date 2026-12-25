@@ -1,7 +1,7 @@
 {
-  "name": "Dagens Fras — Swedish Phrase of the Day",
-  "short_name": "Dagens Fras",
-  "description": "A new Swedish phrase every day with English translation and pronunciation audio.",
+  "name": "Dagens Mening — Swedish Sentence of the Day",
+  "short_name": "Dagens Mening",
+  "description": "A meaningful, semi-advanced Swedish sentence every day with English translation, pronunciation audio, and grammar nuance.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#FAF7F2",

@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dagens Fras — Swedish Phrase of the Day</title>
+  <title>Dagens Mening — Swedish Sentence of the Day</title>
   <meta
     name="description"
-    content="Learn a new Swedish phrase every day with English translation, natural pronunciation audio, example sentences, and cultural notes."
+    content="Learn a meaningful, semi-advanced Swedish sentence every day with natural English translation, pronunciation audio, conversational replies, and grammar notes."
   />
   <meta name="theme-color" content="#FAF7F2" id="themeColorMeta" />
-  <meta property="og:title" content="Dagens Fras — Swedish Phrase of the Day" />
+  <meta property="og:title" content="Dagens Mening — Swedish Sentence of the Day" />
   <meta
     property="og:description"
-    content="One authentic Swedish phrase every day, with English translation, pronunciation audio, and everyday context."
+    content="One useful, natural Swedish sentence every day (B1–B2), with English translation, pronunciation audio, and grammar nuance."
   />
   <meta property="og:type" content="website" />
 
@@ -32,25 +32,25 @@
   <div class="app-shell">
     <!-- Top Header -->
     <header class="site-header">
-      <a href="./" class="brand" id="brandHomeLink" aria-label="Dagens Fras home">
+      <a href="./" class="brand" id="brandHomeLink" aria-label="Dagens Mening home">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
             <rect x="2" y="4" width="20" height="16" rx="3" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.5"/>
             <path d="M9.5 4.75V19.25M2.75 12H21.25" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
           </svg>
         </span>
-        <span class="brand-text">Dagens Fras</span>
+        <span class="brand-text">Dagens Mening</span>
       </a>
 
       <nav class="header-actions" aria-label="App controls">
-        <button type="button" class="icon-btn" id="openLibraryBtn" title="Browse all phrases" aria-label="Browse all phrases">
+        <button type="button" class="icon-btn" id="openLibraryBtn" title="Browse all sentences" aria-label="Browse all sentences">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
           </svg>
           <span class="btn-label-desktop">Archive</span>
         </button>
 
-        <button type="button" class="icon-btn" id="openFavoritesBtn" title="Saved phrases" aria-label="Saved phrases">
+        <button type="button" class="icon-btn" id="openFavoritesBtn" title="Saved sentences" aria-label="Saved sentences">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
           </svg>
@@ -69,7 +69,7 @@
       </nav>
     </header>
 
-    <!-- Main Phrase Stage -->
+    <!-- Main Sentence Stage -->
     <main class="stage">
       <div class="meta-bar">
         <div class="date-group">
@@ -78,7 +78,7 @@
           <time class="meta-date" id="displayDate"></time>
         </div>
         <div class="category-group">
-          <span class="meta-category" id="phraseCategory">Everyday</span>
+          <span class="meta-category" id="phraseCategory">Conversation</span>
           <span class="streak-indicator" id="streakBadge" hidden title="Daily learning streak"></span>
         </div>
       </div>
@@ -87,14 +87,14 @@
         <div class="phrase-top-row">
           <span class="phrase-index" id="phraseIndex">No. 01</span>
           <div class="card-quick-actions">
-            <button type="button" class="subtle-action" id="copyPhraseBtn" title="Copy phrase" aria-label="Copy Swedish phrase">
+            <button type="button" class="subtle-action" id="copyPhraseBtn" title="Copy sentence" aria-label="Copy Swedish sentence">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
                 <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
               </svg>
               <span class="sr-only">Copy</span>
             </button>
-            <button type="button" class="subtle-action fav-btn" id="favoriteBtn" title="Save phrase" aria-label="Save phrase to favorites" aria-pressed="false">
+            <button type="button" class="subtle-action fav-btn" id="favoriteBtn" title="Save sentence" aria-label="Save sentence to favorites" aria-pressed="false">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
               </svg>
@@ -134,12 +134,12 @@
 
         <hr class="card-divider" />
 
-        <!-- Example & Context -->
-        <section class="context-section" aria-label="Example and cultural note">
+        <!-- Follow-up & Grammar/Nuance Note -->
+        <section class="context-section" aria-label="Follow-up reply and grammar note">
           <div class="example-block">
             <div class="section-heading-row">
-              <span class="section-label">In a sentence</span>
-              <button type="button" class="mini-listen-btn" id="listenExampleBtn" aria-label="Listen to example sentence">
+              <span class="section-label">Natural reply</span>
+              <button type="button" class="mini-listen-btn" id="listenExampleBtn" aria-label="Listen to natural reply">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
                   <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
@@ -153,11 +153,11 @@
 
           <div class="note-block">
             <div class="literal-row" id="literalRow" hidden>
-              <span class="section-label">Literally</span>
+              <span class="section-label">Structure / literal sense</span>
               <p class="literal-text" id="literalText"></p>
             </div>
             <div class="tip-row">
-              <span class="section-label">Good to know</span>
+              <span class="section-label">Nuance &amp; grammar</span>
               <p class="note-text" id="phraseNote"></p>
             </div>
           </div>
@@ -165,8 +165,8 @@
       </article>
 
       <!-- Day Navigation -->
-      <nav class="day-nav" aria-label="Navigate phrases by day">
-        <button type="button" class="nav-btn" id="prevDayBtn" aria-label="Previous day's phrase">
+      <nav class="day-nav" aria-label="Navigate sentences by day">
+        <button type="button" class="nav-btn" id="prevDayBtn" aria-label="Previous day's sentence">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="m15 18-6-6 6-6"/>
           </svg>
@@ -175,7 +175,7 @@
 
         <div class="nav-center">
           <button type="button" class="today-btn" id="todayBtn" hidden>Back to today</button>
-          <button type="button" class="surprise-btn" id="randomPhraseBtn" title="Show a random phrase">
+          <button type="button" class="surprise-btn" id="randomPhraseBtn" title="Show a random sentence">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/>
               <path d="m18 2 4 4-4 4"/>
@@ -187,7 +187,7 @@
           </button>
         </div>
 
-        <button type="button" class="nav-btn" id="nextDayBtn" aria-label="Next day's phrase">
+        <button type="button" class="nav-btn" id="nextDayBtn" aria-label="Next day's sentence">
           <span>Next</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="m9 18 6-6-6-6"/>
@@ -197,7 +197,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>A new phrase every morning · Press <kbd>Space</kbd> to listen</p>
+      <p>A useful Swedish sentence every morning · Press <kbd>Space</kbd> to listen</p>
       <p class="voice-meta" id="voiceMeta"></p>
     </footer>
   </div>
@@ -207,8 +207,8 @@
   <aside class="drawer" id="phraseDrawer" aria-modal="true" role="dialog" aria-labelledby="drawerTitle" hidden>
     <div class="drawer-header">
       <div>
-        <h2 class="drawer-title" id="drawerTitle">Phrase Archive</h2>
-        <p class="drawer-subtitle" id="drawerSubtitle">Browse and listen to every phrase</p>
+        <h2 class="drawer-title" id="drawerTitle">Sentence Archive</h2>
+        <p class="drawer-subtitle" id="drawerSubtitle">Browse and listen to every sentence</p>
       </div>
       <button type="button" class="icon-btn" id="closeDrawerBtn" aria-label="Close drawer">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -222,10 +222,10 @@
         type="search"
         id="drawerSearchInput"
         class="drawer-search"
-        placeholder="Search Swedish or English…"
-        aria-label="Search phrases"
+        placeholder="Search Swedish, English, or grammar…"
+        aria-label="Search sentences"
       />
-      <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter phrases by category"></div>
+      <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter sentences by category"></div>
     </div>
 
     <ul class="drawer-list" id="drawerList"></ul>
